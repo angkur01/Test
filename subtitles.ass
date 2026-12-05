@@ -1,0 +1,23 @@
+[Script Info]
+Title: Slime Mart Haul Edit
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: MainCaption,DejaVu Sans,64,&H00FFFFFF,&H001CE0FF,&H00101010,&HB0000000,-1,0,0,0,100,100,1.5,0,1,8,4,2,60,60,280,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:00.98,MainCaption,,0,0,0,,{\fscx84\fscy84\t(0,100,\fscx106\fscy106)\t(100,170,\fscx100\fscy100)\fad(40,80)}WAIT FOR IT...
+Dialogue: 0,0:00:01.20,0:00:02.30,MainCaption,,0,0,0,,{\fscx78\fscy78\t(0,95,\fscx112\fscy112)\t(95,180,\fscx100\fscy100)\fad(40,80)\c&H001CE0FF&}OH YEAH!!
+Dialogue: 0,0:00:02.34,0:00:03.40,MainCaption,,0,0,0,,{\fscx84\fscy84\t(0,100,\fscx106\fscy106)\t(100,170,\fscx100\fscy100)\fad(40,80)}FOUND {\c&H001CE0FF&}SLIME MART!
+Dialogue: 0,0:00:03.50,0:00:05.38,MainCaption,,0,0,0,,{\fscx84\fscy84\t(0,100,\fscx106\fscy106)\t(100,170,\fscx100\fscy100)\fad(40,80)}GRABBING THE {\c&H001CE0FF&}FIRST ONE!
+Dialogue: 0,0:00:05.48,0:00:07.20,MainCaption,,0,0,0,,{\fscx84\fscy84\t(0,100,\fscx106\fscy106)\t(100,170,\fscx100\fscy100)\fad(40,80)}CLEARING THE {\c&H001CE0FF&}TOP SHELF!
+Dialogue: 0,0:00:07.30,0:00:09.35,MainCaption,,0,0,0,,{\fscx84\fscy84\t(0,100,\fscx106\fscy106)\t(100,170,\fscx100\fscy100)\fad(40,80)}SO MANY {\c&H001CE0FF&}YELLOW BAGS!
+Dialogue: 0,0:00:09.45,0:00:10.90,MainCaption,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx110\fscy110)\t(100,180,\fscx100\fscy100)\fad(40,80)\c&H001CE0FF&}PURE HAPPINESS!
+Dialogue: 0,0:00:11.00,0:00:13.00,MainCaption,,0,0,0,,{\fscx84\fscy84\t(0,100,\fscx106\fscy106)\t(100,170,\fscx100\fscy100)\fad(40,80)}ARMS {\c&H001CE0FF&}COMPLETELY FULL!
+Dialogue: 0,0:00:13.10,0:00:15.70,MainCaption,,0,0,0,,{\fscx84\fscy84\t(0,100,\fscx106\fscy106)\t(100,170,\fscx100\fscy100)\fad(40,90)}HURRY & GET {\c&H001CE0FF&}YOURS TODAY!
